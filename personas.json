@@ -214,5 +214,7 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id":"bruna","platform":"web","profile":"Corredora iniciante, 29 anos, usa um iPhone pequeno, lê em português, tem pouca paciência.","goal":"Entender o que o Race Running faz e encontrar onde criar a conta, sem criar.","locale":"pt-BR","geo":[-8.0476,-34.877],"device":{"name":"iPhone SE, Safari (WebKit)","emulate":"iPhone SE","theme":"dark"}},
+  {"id":"carlos","platform":"web","profile":"Corredor de meia maratona, 48 anos, usa Android, gosta de letra legível.","goal":"Descobrir os recursos para organizar provas e gastos e ler as dúvidas frequentes.","locale":"pt-BR","geo":[-23.5505,-46.6333],"device":{"name":"Galaxy S24, Chrome (Chromium)","emulate":"Galaxy S24","theme":"light"}}
 ]
